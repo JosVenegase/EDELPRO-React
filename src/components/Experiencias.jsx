@@ -1,0 +1,2 @@
+import React, {useEffect} from 'react';
+export default function Experiencias(){useEffect(()=>{if(document.querySelector('script[data-edel-elfsight]'))return;const script=document.createElement('script');script.src='https://elfsightcdn.com/platform.js';script.async=true;script.dataset.edelElfsight='true';document.body.appendChild(script);},[]);return <section id="experiencias"><h2 className="section-title">Experiencias</h2><div className="elfsight-app-b50a0b24-5a39-4589-834c-9aab68779b53" data-elfsight-app-lazy="" /></section>;}

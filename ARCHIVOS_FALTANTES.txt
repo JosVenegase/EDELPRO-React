@@ -1,0 +1,31 @@
+Archivos referenciados por el index original y no incluidos en los archivos suministrados:
+
+logo.svg
+video.mp4
+EDELPRO 007.jpg
+EDELPRO 008.jpg
+EDELPRO 009.jpg
+EDELPRO 010.jpg
+EDELPRO 011.jpg
+EDELPRO 012.jpg
+EDELPRO 013.jpg
+EDELPRO 014.jpg
+EDELPRO 015.jpg
+EDELPRO 016.jpg
+EDELPRO 017.jpg
+EDELPRO 018.jpg
+EDELPRO 020.jpg
+EDELPRO 019.jpg
+EDELPRO 021.jpg
+EDELPRO 022.JPG
+EDELPRO 023.JPG
+EDELPRO 024.JPG
+EDELPRO 025.JPG
+EDELPRO 026.JPG
+EDELPRO 027.JPG
+evento1.jpg
+evento2.jpg
+evento3.jpg
+evento4.jpg
+evento5.jpg
+evento6.jpg

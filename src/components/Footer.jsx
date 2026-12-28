@@ -1,0 +1,2 @@
+import React from 'react';
+export default function Footer(){return <footer><p>© 2026 Productora Edelweiss. Todos los derechos reservados.</p><div className="footer-links"><a href="https://www.instagram.com/productoraedelweiss/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://wa.me/56946567767" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://maps.app.goo.gl/bf8zykEijQRiGqwT9" target="_blank" rel="noopener noreferrer">Google Maps</a></div></footer>;}

@@ -1,0 +1,2 @@
+import React from 'react';
+export default function Hero(){return <section className="hero"><video className="video-bg" autoPlay muted loop playsInline><source src="/img/video_edel.mp4" type="video/mp4" /></video><div className="hero-overlay"/><div className="hero-content"><h1>Producción de eventos con identidad y excelencia</h1><p>Creamos experiencias memorables con estética, técnica y precisión.</p><a href="#cotizar" className="btn">Cotizar evento</a></div></section>;}

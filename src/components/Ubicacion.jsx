@@ -1,0 +1,2 @@
+import React from 'react';
+export default function Ubicacion(){return <section id="ubicacion"><h2 className="section-title">Ubicación</h2><div className="map-container"><iframe src="https://maps.google.com/maps?q=-33.6342775,-70.8738384&t=k&z=19&output=embed" width="100%" height="100%" style={{border:0}} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Ubicación Productora Edelweiss" /></div></section>;}
